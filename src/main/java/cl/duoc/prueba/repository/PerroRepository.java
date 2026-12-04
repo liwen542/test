@@ -1,6 +1,9 @@
 package cl.duoc.prueba.repository;
 
+import java.sql.Connection;
+
 public class PerroRepository {
-    pribvate
+
+private Connection coneLocal;
 
 }
